@@ -1,0 +1,49 @@
+# No necesito esto en la imagen
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist
+build
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+repair_order-env/
+
+# Git
+.git
+.gitignore
+
+# Tests y cache de pytest
+.pytest_cache
+.coverage
+htmlcov/
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Variables de entorno locales
+.env
+
+# Docker
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# Documentación y configs locales
+README.md
+.claude/
+
+# Scripts que no necesito en producción
+scripts/

@@ -1,0 +1,11 @@
+from enum import Enum
+
+
+class OrderStatusResponse(str, Enum):
+    CREATED = "CREATED"
+    AUTHORIZED = "AUTHORIZED"
+    WAITING_FOR_APPROVAL = "WAITING_FOR_APPROVAL"
+    IN_PROGRESS = "IN_PROGRESS"
+    COMPLETED = "COMPLETED"
+    DELIVERED = "DELIVERED"
+    CANCELLED = "CANCELLED"
